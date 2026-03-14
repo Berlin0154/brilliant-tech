@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Brilliant Tech</title>
+<style>
+  body {
+    margin:0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color:white;
+    overflow-x:hidden;
+    /* Kenyan tech background covering whole page */
+    background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)),
+                url('download (9).jpg') 
+                center/cover no-repeat fixed;
+  }
+  a {text-decoration:none;}
+  .glass-box {
+    background: rgba(255,255,255,0.1); 
+    backdrop-filter: blur(15px); 
+    padding:50px; 
+    border-radius:20px; 
+    box-shadow:0 0 30px rgba(0,255,255,0.2); 
+    max-width:900px; 
+    width:90%; 
+    text-align:left;
+    margin:0 auto;
+  }
+  .leadership-card {
+    background:rgba(255,255,255,0.1); 
+    backdrop-filter:blur(10px); 
+    padding:20px; 
+    border-radius:15px; 
+    box-shadow:0 8px 30px rgba(0,0,0,0.2); 
+    width:200px; 
+    text-align:center;
+  }
+  .home-header {
+    display:flex; justify-content:space-between; align-items:center; 
+    padding:20px 50px; 
+    background:linear-gradient(90deg, #4b6cb7, #182848); 
+    color:white; position:sticky; top:0; z-index:1000; 
+    box-shadow:0 4px 20px rgba(0,0,0,0.3);
+  }
+  .home-header ul {
+    list-style:none; display:flex; gap:25px; margin:0; padding:0;
+  }
+  .home-header a {
+    color:white; font-weight:bold; transition:0.3s;
+  }
+  @keyframes float1 {
+    0% { transform: translateY(0px) translateX(0px); }
+    100% { transform: translateY(30px) translateX(30px); }
+  }
+  @keyframes float2 {
+    0% { transform: translateY(0px) translateX(0px); }
+    100% { transform: translateY(-30px) translateX(-30px); }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="home-header">
+  <h1 style="margin:0; font-size:2rem; font-weight:bold; letter-spacing:1px;">Brilliant<span style="color:#ffd700;">Tech</span></h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section id="about" style="padding:80px 20px; max-width:1000px; margin:0 auto; text-align:center; position:relative;">
+
+  <!-- Floating neon shapes -->
+  <div style="position:absolute; width:200px; height:200px; border-radius:50%; background:radial-gradient(#ff0080, transparent); top:-50px; left:-50px; filter:blur(100px); opacity:0.4; animation:float1 6s infinite alternate;"></div>
+  <div style="position:absolute; width:150px; height:150px; border-radius:50%; background:radial-gradient(#00ffff, transparent); bottom:-40px; right:-40px; filter:blur(80px); opacity:0.5; animation:float2 8s infinite alternate;"></div>
+
+  <h2 style="font-size:3rem; margin-bottom:40px; color:#00ffff; text-shadow:0 0 15px #00ffff, 0 0 30px #00ffff;">About Brilliant Tech</h2>
+
+  <div class="glass-box">
+    <p style="font-size:1.2rem; line-height:1.8; margin-bottom:20px;">
+      <strong>Brilliant Tech</strong> is a cutting-edge technology company founded in 2020 by <strong>Berlin Brilliant</strong> with the vision of transforming ideas into innovative digital solutions. We specialize in web development, mobile applications, and custom software systems that empower businesses to succeed in the digital age.
+    </p>
+
+    <h3 style="color:#ffd700; margin-bottom:15px;">Our Mission</h3>
+    <p style="font-size:1.2rem; line-height:1.8; margin-bottom:20px;">
+      To deliver high-quality digital solutions that are innovative, secure, and tailored to the unique needs of each client, helping them grow and thrive online.
+    </p>
+
+    <h3 style="color:#ffd700; margin-bottom:15px;">Our Vision</h3>
+    <p style="font-size:1.2rem; line-height:1.8; margin-bottom:20px;">
+      To become a global leader in technology solutions, recognized for creativity, reliability, and transformative impact.
+    </p>
+
+    <h3 style="color:#ffd700; margin-bottom:15px;">Core Values</h3>
+    <ul style="font-size:1.2rem; line-height:1.8; margin-bottom:30px;">
+      <li>Innovation & Creativity</li>
+      <li>Customer-Centric Approach</li>
+      <li>Integrity & Transparency</li>
+      <li>Excellence in Execution</li>
+      <li>Collaboration & Teamwork</li>
+    </ul>
+
+    <h3 style="color:#ffd700; margin-bottom:25px;">Our Leadership</h3>
+    <div style="display:flex; flex-wrap:wrap; gap:25px; justify-content:center; margin-bottom:30px;">
+      <div class="leadership-card">
+        <h4 style="margin-bottom:10px; color:#00ffff;">Berlin Brilliant</h4>
+        <p style="margin:0; font-size:1rem;">Founder & CTO</p>
+      </div>
+      <div class="leadership-card">
+        <h4 style="margin-bottom:10px; color:#00ffff;">Aisha Mwangi</h4>
+        <p style="margin:0; font-size:1rem;">CEO</p>
+      </div>
+      <div class="leadership-card">
+        <h4 style="margin-bottom:10px; color:#00ffff;">James Otieno</h4>
+        <p style="margin:0; font-size:1rem;">COO</p>
+      </div>
+      <div class="leadership-card">
+        <h4 style="margin-bottom:10px; color:#00ffff;">Lydia Kamau</h4>
+        <p style="margin:0; font-size:1rem;">Head of Design</p>
+      </div>
+      <div class="leadership-card">
+        <h4 style="margin-bottom:10px; color:#00ffff;">Samuel Njoroge</h4>
+        <p style="margin:0; font-size:1rem;">Head of Development</p>
+      </div>
+    </div>
+
+    <h3 style="color:#ffd700; margin-bottom:20px;">Our Milestones</h3>
+    <ul style="font-size:1.2rem; line-height:1.8;">
+      <li>2020: Founded by Berlin Brilliant in Nairobi, Kenya</li>
+      <li>2021: Launched first major client project - SACCO Management System</li>
+      <li>2022: Expanded to Mobile App Development & Web Applications</li>
+      <li>2023: Recognized as top tech company in East Africa</li>
+      <li>2024: Partnered with international tech firms for AI & Blockchain solutions</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer style="text-align:center; padding:20px 0; background:#182848; color:white; box-shadow:0 -4px 20px rgba(0,0,0,0.3); margin-top:50px;">
+  <small>© 2026 Brilliant Tech</small>
+</footer>
+
+</body>
+</html>

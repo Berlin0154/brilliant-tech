@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Brilliant Tech</title>
+<style>
+  body {
+    margin:0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color:white;
+    overflow-x:hidden;
+    /* Kenyan tech background covering whole page */
+    background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)),
+                url('images.jpg') 
+                center/cover no-repeat fixed;
+  }
+  a {text-decoration:none;}
+  .glass-box {
+    background: rgba(255,255,255,0.1); 
+    backdrop-filter: blur(15px); 
+    padding:50px; 
+    border-radius:20px; 
+    box-shadow:0 0 30px rgba(0,255,255,0.2); 
+    max-width:1000px; 
+    width:90%; 
+    text-align:center;
+    margin:0 auto;
+  }
+  .service-card {
+    flex:1 1 250px; 
+    background: rgba(255,255,255,0.1); 
+    backdrop-filter: blur(15px); 
+    padding:30px; 
+    border-radius:15px; 
+    box-shadow:0 8px 30px rgba(0,0,0,0.1); 
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,255,255,0.3);
+    cursor:pointer;
+  }
+  .home-header {
+    display:flex; justify-content:space-between; align-items:center; 
+    padding:20px 50px; 
+    background:linear-gradient(90deg, #4b6cb7, #182848); 
+    color:white; position:sticky; top:0; z-index:1000; 
+    box-shadow:0 4px 20px rgba(0,0,0,0.3);
+  }
+  .home-header ul {
+    list-style:none; display:flex; gap:25px; margin:0; padding:0;
+  }
+  .home-header a {
+    color:white; font-weight:bold; transition:0.3s;
+  }
+  @keyframes float1 {
+    0% { transform: translateY(0px) translateX(0px); }
+    100% { transform: translateY(30px) translateX(30px); }
+  }
+  @keyframes float2 {
+    0% { transform: translateY(0px) translateX(0px); }
+    100% { transform: translateY(-30px) translateX(-30px); }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="home-header">
+  <h1 style="margin:0; font-size:2rem; font-weight:bold;">Brilliant<span style="color:#ffd700;">Tech</span></h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== SERVICES SECTION ===== -->
+<section id="services" style="padding:100px 20px; position:relative; text-align:center;">
+
+  <!-- Floating neon shapes -->
+  <div style="position:absolute; width:200px; height:200px; border-radius:50%; background:radial-gradient(#ff0080, transparent); top:-50px; left:-50px; filter:blur(100px); opacity:0.4; animation:float1 6s infinite alternate;"></div>
+  <div style="position:absolute; width:150px; height:150px; border-radius:50%; background:radial-gradient(#00ffff, transparent); bottom:-40px; right:-40px; filter:blur(80px); opacity:0.5; animation:float2 8s infinite alternate;"></div>
+
+  <h2 style="font-size:3rem; margin-bottom:50px; color:#00ffff; text-shadow:0 0 15px #00ffff, 0 0 30px #00ffff;">Our Services</h2>
+
+  <div class="glass-box" style="display:flex; flex-wrap:wrap; gap:30px; justify-content:center;">
+
+    <div class="service-card">
+      <h3 style="margin-bottom:15px; font-size:1.5rem; color:#ffd700;">💻 Website Development</h3>
+      <p style="font-size:1rem; line-height:1.6;">Custom, modern, and responsive websites optimized for speed and user experience. Perfect for businesses of all sizes.</p>
+    </div>
+
+    <div class="service-card">
+      <h3 style="margin-bottom:15px; font-size:1.5rem; color:#ffd700;">📱 Mobile App Development</h3>
+      <p style="font-size:1rem; line-height:1.6;">High-performance iOS and Android applications with intuitive UI and seamless user experience.</p>
+    </div>
+
+    <div class="service-card">
+      <h3 style="margin-bottom:15px; font-size:1.5rem; color:#ffd700;">🎨 UI / UX Design</h3>
+      <p style="font-size:1rem; line-height:1.6;">Elegant, user-friendly designs for websites and apps that increase engagement and conversion rates.</p>
+    </div>
+
+    <div class="service-card">
+      <h3 style="margin-bottom:15px; font-size:1.5rem; color:#ffd700;">🛠️ Technical Support</h3>
+      <p style="font-size:1rem; line-height:1.6;">Reliable 24/7 support for your websites, apps, and software systems to ensure smooth operations.</p>
+    </div>
+
+    <div class="service-card">
+      <h3 style="margin-bottom:15px; font-size:1.5rem; color:#ffd700;">☁️ Cloud Solutions</h3>
+      <p style="font-size:1rem; line-height:1.6;">Secure cloud hosting, storage, and integration solutions for scalable business operations.</p>
+    </div>
+
+    <div class="service-card">
+      <h3 style="margin-bottom:15px; font-size:1.5rem; color:#ffd700;">🔒 Cybersecurity</h3>
+      <p style="font-size:1rem; line-height:1.6;">Advanced security audits, penetration testing, and system hardening to protect your digital assets.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer style="text-align:center; padding:20px 0; background:#182848; color:white; box-shadow:0 -4px 20px rgba(0,0,0,0.3); margin-top:50px;">
+  <small>© 2026 Brilliant Tech</small>
+</footer>
+
+</body>
+</html>

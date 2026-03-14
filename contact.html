@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Brilliant Tech</title>
+<style>
+  body {
+    margin:0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color:white;
+    overflow-x:hidden;
+    background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)),
+                url('images (3).jpg') 
+                center/cover no-repeat fixed;
+  }
+  a {text-decoration:none;}
+  .glass-box {
+    background: rgba(255,255,255,0.1); 
+    backdrop-filter: blur(15px); 
+    padding:50px; 
+    border-radius:25px; 
+    box-shadow:0 0 50px rgba(0,255,255,0.2), 0 0 100px rgba(255,0,255,0.1);
+    max-width:400px; 
+    width:90%; 
+    text-align:center;
+    margin:0 auto;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .glass-box:hover {
+    transform: translateY(-10px);
+    box-shadow:0 0 80px rgba(0,255,255,0.4), 0 0 120px rgba(255,0,255,0.3);
+  }
+  .home-header {
+    display:flex; justify-content:space-between; align-items:center; 
+    padding:20px 50px; 
+    background:linear-gradient(90deg, #4b6cb7, #182848); 
+    color:white; position:sticky; top:0; z-index:1000; 
+    box-shadow:0 4px 20px rgba(0,0,0,0.3);
+  }
+  .home-header ul {
+    list-style:none; display:flex; gap:25px; margin:0; padding:0;
+  }
+  .home-header a {
+    color:white; font-weight:bold; transition:0.3s;
+  }
+  .home-header a:hover {
+    text-shadow:0 0 15px #ffd700, 0 0 30px #ff00ff;
+    color:#fff;
+  }
+  @keyframes float1 {
+    0% { transform: translateY(0px) translateX(0px); }
+    100% { transform: translateY(30px) translateX(30px); }
+  }
+  @keyframes float2 {
+    0% { transform: translateY(0px) translateX(0px); }
+    100% { transform: translateY(-30px) translateX(-30px); }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="home-header">
+  <h1 style="margin:0; font-size:2rem; font-weight:bold;">Brilliant<span style="color:#ffd700;">Tech</span></h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section id="contact" style="padding:100px 20px; position:relative; text-align:center;">
+
+  <!-- Floating neon shapes -->
+  <div style="position:absolute; width:200px; height:200px; border-radius:50%; background:radial-gradient(#ff0080, transparent); top:-50px; left:-50px; filter:blur(100px); opacity:0.4; animation:float1 6s infinite alternate;"></div>
+  <div style="position:absolute; width:150px; height:150px; border-radius:50%; background:radial-gradient(#00ffff, transparent); bottom:-40px; right:-40px; filter:blur(80px); opacity:0.5; animation:float2 8s infinite alternate;"></div>
+
+  <h2 style="font-size:3rem; margin-bottom:50px; color:#00ffff; text-shadow:0 0 15px #00ffff, 0 0 30px #00ffff;">Contact Us</h2>
+
+  <div class="glass-box">
+    <p style="font-size:1.2rem; margin-bottom:25px;">📧 <span style="color:#ffd700;">Email:</span> brillianttech@email.com</p>
+    <p style="font-size:1.2rem; margin-bottom:25px;">📞 <span style="color:#ffd700;">Phone:</span> +254 740894154</p>
+    <p style="font-size:1.2rem;">📍 <span style="color:#ffd700;">Location:</span> Homabay, Kenya</p>
+  </div>
+
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer style="text-align:center; padding:20px 0; background:#182848; color:white; box-shadow:0 -4px 20px rgba(0,0,0,0.3); margin-top:50px;">
+  <small>© 2026 Brilliant Tech</small>
+</footer>
+
+</body>
+</html>

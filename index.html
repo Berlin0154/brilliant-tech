@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brilliant Tech</title>
+  <style>
+    body {
+      margin:0;
+      font-family: Arial, sans-serif;
+      color:#fff;
+      /* Kenyan tech background covering whole page */
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                  url('download (7).jpg') 
+                  center/cover no-repeat fixed;
+    }
+    a {text-decoration:none;}
+    .glass-card {background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); padding:30px; border-radius:15px; width:250px; box-shadow:0 8px 30px rgba(0,0,0,0.1); margin-bottom:20px;}
+    .cards {display:flex; flex-wrap:wrap; justify-content:center; gap:30px;}
+    .home-services {padding:80px 20px; text-align:center; background: rgba(0,0,0,0.4);}
+  </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header style="display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background:linear-gradient(90deg, #4b6cb7, #182848); color:white; position:sticky; top:0; z-index:1000;">
+  <h1 style="margin:0; font-size:2rem;">Brilliant<span style="color:#ffd700;">Tech</span></h1>
+
+  <nav>
+    <ul style="list-style:none; display:flex; gap:25px; margin:0; padding:0;">
+      <li><a href="index.html" style="color:white; font-weight:bold;">Home</a></li>
+      <li><a href="about.html" style="color:white; font-weight:bold;">About</a></li>
+      <li><a href="services.html" style="color:white; font-weight:bold;">Services</a></li>
+      <li><a href="projects.html" style="color:white; font-weight:bold;">Projects</a></li>
+      <li><a href="contact.html" style="color:white; font-weight:bold;">Contact</a></li>
+      <li><a href="gallery.html" style="color:white; font-weight:bold;">Gallery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section id="home" style="height:90vh; display:flex; justify-content:center; align-items:center; text-align:center; position:relative;">
+  <div class="hero-content" style="position:relative; max-width:700px;">
+    <h2 style="font-size:3rem; margin-bottom:20px; text-shadow:0 0 20px #ffd700;">Welcome to Brilliant Tech</h2>
+    <p style="font-size:1.2rem; margin-bottom:30px; line-height:1.6;">
+      We build modern websites, software systems, and digital solutions for businesses and individuals.
+    </p>
+    <a href="contact.html" style="padding:15px 35px; background:#ffd700; color:#182848; font-weight:bold; border-radius:8px; transition:0.3s;">Get Started</a>
+  </div>
+</section>
+
+<!-- ===== SERVICES PREVIEW ===== -->
+<section class="home-services">
+  <h2 style="font-size:2.5rem; margin-bottom:50px;">Our Expertise</h2>
+  <div class="cards">
+    <div class="glass-card">
+      <div class="icon" style="font-size:2.5rem; margin-bottom:15px;">💻</div>
+      <h3 style="margin-bottom:10px;">Web Development</h3>
+      <p style="line-height:1.4;">Modern responsive websites built with latest technologies.</p>
+    </div>
+    <div class="glass-card">
+      <div class="icon" style="font-size:2.5rem; margin-bottom:15px;">📱</div>
+      <h3 style="margin-bottom:10px;">Mobile Apps</h3>
+      <p style="line-height:1.4;">Powerful Android and iOS applications.</p>
+    </div>
+    <div class="glass-card">
+      <div class="icon" style="font-size:2.5rem; margin-bottom:15px;">⚙️</div>
+      <h3 style="margin-bottom:10px;">Software Systems</h3>
+      <p style="line-height:1.4;">Custom systems like SACCO and voting portals.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer style="text-align:center; padding:20px 0; background:rgba(24,40,72,0.9); color:white;">
+  <small>© 2026 Brilliant Tech. All rights reserved.</small>
+</footer>
+<script src="background.js"></script>
+</body>
+</html>
